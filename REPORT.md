@@ -1,12 +1,12 @@
 # biterik/ovito-auto-viz — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fovito-auto-viz%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fovito-auto-viz%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-21T10:28:15Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-22T10:05:52Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-08-04 |
-| Tracked by repo-vitals since | 2026-07-22 (153 days)³ |
+| Tracked by repo-vitals since | 2026-07-22 (154 days)³ |
 
 
 ## Summary
@@ -15,7 +15,7 @@ _Updated 2026-12-21T10:28:15Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 |---|---:|---:|---:|
 | Views | 12 | 33 | 83 |
 | Unique visitors¹ | 8 | 26 | 46 |
-| Clones | 362 | 871 | 1237 |
+| Clones | 376 | 887 | 1254 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-21T10:28:15Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-07-22 (153 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-07-22 (154 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
-| Views | 83 | 16.3 |
+| Views | 83 | 16.2 |
 | Unique visitors¹ | 46 | 9.0 |
-| Clones | 1237 | 242.5 |
-| Unique cloners¹ | 807 | 158.2 |
+| Clones | 1254 | 244.3 |
+| Unique cloners¹ | 819 | 159.5 |
 | Stars gained | 0 | 0.0 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,25 +39,24 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▁▆▁█▁▁▁▁▃▁▁▁▁▅▁▁▁▁▁▁▁▁▃▁▁▃▁·  (12 total)
-clones ▁▃▁▃▃█▂▂▇▂▁▁▃▂▁▃▁▂▄▁▅▅▁▅▄▂▃▁▃·  (362 total)
+views  ▁▁▆▁█▁▁▁▁▃▁▁▁▁▅▁▁▁▁▁▁▁▁▃▁▁▃▁▁·  (12 total)
+clones ▃▁▃▃█▂▂▇▂▁▁▃▂▁▃▁▂▄▁▅▅▁▅▄▂▃▁▃▃·  (376 total)
 ```
 
 ('·' = day without data)
 
 Stars: **0** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 8 unique visitors → 230 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 8 unique visitors → 240 unique cloners → 0 stars gained → 0 downloads gained
 
 ## Where visitors come from (14-day window)
 
 | Referrer | Views | Unique |
 |---|---:|---:|
-| Google | 2 | 2 |
-| chatgpt.com | 1 | 1 |
+| Google | 1 | 1 |
 
 | Popular path | Views | Unique |
 |---|---:|---:|
-| `/biterik/ovito-auto-viz` | 3 | 3 |
+| `/biterik/ovito-auto-viz` | 1 | 1 |
 | `/biterik/ovito-auto-viz/blob/main/docs/graphical-abstract.png` | 1 | 1 |
 
 ## Releases
@@ -92,7 +91,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-ovito-auto-viz-2026-12-21.md](reports/biterik-ovito-auto-viz-2026-12-21.md)
+[reports/biterik-ovito-auto-viz-2026-12-22.md](reports/biterik-ovito-auto-viz-2026-12-22.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
