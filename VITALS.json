@@ -7,27 +7,27 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2027-01-01T10:58:24Z",
-  "date": "2027-01-01",
+  "collected_at": "2027-01-02T10:16:20Z",
+  "date": "2027-01-02",
   "derived": {
-    "clones_last_30d": 315,
-    "clones_last_7d": 55,
+    "clones_last_30d": 321,
+    "clones_last_7d": 50,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 210,
-      "unique_visitors": 4
+      "unique_cloners": 214,
+      "unique_visitors": 5
     },
-    "history_days": 164,
+    "history_days": 165,
     "per_30d": {
-      "clones": 247.0,
+      "clones": 246.9,
       "downloads_gained": 0.0,
       "stars_gained": 0.0,
-      "unique_cloners": 161.5,
-      "unique_visitors": 8.4,
-      "views": 15.2
+      "unique_cloners": 161.6,
+      "unique_visitors": 8.5,
+      "views": 15.3
     },
     "repo_created_at": "2026-08-04T17:49:20Z",
     "star_forecast": {
@@ -40,39 +40,39 @@
     "stars_gained_7d": 0,
     "stars_now": 0,
     "totals": {
-      "clones": 1350,
+      "clones": 1358,
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 883,
-      "unique_visitors": 46,
-      "views": 83
+      "unique_cloners": 889,
+      "unique_visitors": 47,
+      "views": 84
     },
-    "tracking_days": 164,
+    "tracking_days": 165,
     "tracking_since": "2026-07-22",
-    "views_last_30d": 4,
-    "views_last_7d": 0,
-    "views_prev_7d": 1,
+    "views_last_30d": 5,
+    "views_last_7d": 1,
+    "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 315,
+        "clones": 321,
         "downloads_gained": 0,
         "stars_gained": 0,
-        "unique_visitors": 4,
-        "views": 4
+        "unique_visitors": 5,
+        "views": 5
       },
       "365d": {
-        "clones": 1350,
+        "clones": 1358,
         "downloads_gained": 0,
         "stars_gained": 0,
-        "unique_visitors": 46,
-        "views": 83
+        "unique_visitors": 47,
+        "views": 84
       },
       "90d": {
-        "clones": 824,
+        "clones": 810,
         "downloads_gained": 0,
         "stars_gained": 0,
-        "unique_visitors": 16,
-        "views": 23
+        "unique_visitors": 17,
+        "views": 24
       }
     }
   },
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-31T10:46:39Z",
-    "size_kb": 6691
+    "pushed_at": "2027-01-01T10:58:28Z",
+    "size_kb": 6693
   },
   "popularity": {
     "forks": 0,
@@ -119,10 +119,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-12-18": {
-        "count": 11,
-        "uniques": 6
-      },
       "2026-12-19": {
         "count": 4,
         "uniques": 3
@@ -174,13 +170,17 @@
       "2026-12-31": {
         "count": 5,
         "uniques": 5
+      },
+      "2027-01-01": {
+        "count": 8,
+        "uniques": 6
       }
     },
     "paths": [
       {
-        "count": 1,
+        "count": 2,
         "path": "/biterik/ovito-auto-viz",
-        "uniques": 1
+        "uniques": 2
       }
     ],
     "referrers": [
@@ -191,10 +191,6 @@
       }
     ],
     "views": {
-      "2026-12-18": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-12-19": {
         "count": 1,
         "uniques": 1
@@ -246,6 +242,10 @@
       "2026-12-31": {
         "count": 0,
         "uniques": 0
+      },
+      "2027-01-01": {
+        "count": 1,
+        "uniques": 1
       }
     }
   }
